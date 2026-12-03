@@ -52,7 +52,7 @@ constants.icons = {
     Text =          " ",
     TypeParameter = " ",
     Unit =          " ",
-    Value =         " ",
+    Value =         "󰎠 ",
     Variable =      " ",
   },
   diagnostics = {
